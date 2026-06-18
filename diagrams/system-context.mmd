@@ -1,0 +1,8 @@
+flowchart LR
+  Mobile[Mobile App] --> Boundary[Backend Capability Boundary]
+  Boundary --> Data[Policy-Protected Data Layer]
+  Boundary --> Messaging[Notifications and Messaging]
+  Boundary --> Diagnostics[Diagnostics and Observability]
+  Console[Operations Console] --> Boundary
+  Release[Release Governance] --> Mobile
+  Release --> Boundary

@@ -1,0 +1,8 @@
+flowchart TD
+  Event[User-facing event or request] --> Capture[Safe diagnostic or operational record]
+  Capture --> Review[Operator review]
+  Review --> Action[Controlled backend action]
+  Action --> UserUpdate[User-visible update where appropriate]
+  Review --> InternalNote[Private internal note]
+  UserUpdate --> Outcome[Resolved or monitored outcome]
+  InternalNote --> Outcome

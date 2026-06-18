@@ -1,0 +1,26 @@
+# Local system files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Environment and secret files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.mobileprovision
+
+# Build output
+node_modules/
+dist/
+build/
+coverage/
+
+# Local notes that should not be published
+_private/
+private-notes/
+secrets/
