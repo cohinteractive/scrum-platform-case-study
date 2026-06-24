@@ -4,6 +4,14 @@ Scrum is a private, production-oriented sports marketplace and assistance platfo
 
 This repository is a public architecture case study. It is designed to show engineering maturity, product architecture, release discipline, and operational thinking without exposing production source code or commercially sensitive implementation details.
 
+## Product links
+
+* Website: [scrumapp.io](https://scrumapp.io/)
+* iOS app: [The Scrum App on the App Store](https://apps.apple.com/us/app/the-scrum-app/id6761895183)
+* Android app: [The Scrum App on Google Play](https://play.google.com/store/apps/details?id=com.scrum.app&pli=1)
+
+This repository does not contain the production app source code. It exists as a public engineering and architecture case study for the Scrum platform.
+
 ## What this repository is
 
 This repo is a curated public evidence layer for Scrum. It explains the product at a high level, shows selected architecture boundaries, and includes sanitized example patterns that are representative of the engineering approach.
@@ -14,15 +22,15 @@ It is intended for recruiters, collaborators, investors, and technical reviewers
 
 This is not the Scrum production app. It does not contain:
 
-- production source code
-- production database schema
-- migrations or backend deployment artifacts
-- real environment files or configuration values
-- real user data
-- private business logic
-- proprietary sourcing, matching, ranking, or agent logic
-- internal admin permissions or operational commands
-- complete workflow details that would enable a competitor to rebuild the product
+* production source code
+* production database schema
+* migrations or backend deployment artifacts
+* real environment files or configuration values
+* real user data
+* private business logic
+* proprietary sourcing, matching, ranking, or agent logic
+* internal admin permissions or operational commands
+* complete workflow details that would enable a competitor to rebuild the product
 
 ## Product overview
 
@@ -88,11 +96,11 @@ The `examples/` directory contains small, sanitized TypeScript examples. They ar
 
 The private Scrum repositories remain closed. Public material is deliberately limited to:
 
-- product-level descriptions
-- architectural responsibility maps
-- sanitized examples
-- non-sensitive decision records
-- mock or redacted screenshots
-- general delivery and governance principles
+* product-level descriptions
+* architectural responsibility maps
+* sanitized examples
+* non-sensitive decision records
+* mock or redacted screenshots
+* general delivery and governance principles
 
 The goal is to prove that the system is real and carefully engineered, without giving away the system itself.
